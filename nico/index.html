@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nico2d / nico3d | NiCo 工作室</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, sans-serif; background-color: #0a0e17; color: #e2e8f0; line-height: 1.6; }
+        header { display: flex; justify-content: space-between; align-items: center; padding: 20px 50px; background-color: #141a29; border-bottom: 1px solid #1e2740; }
+        .logo { font-size: 24px; font-weight: bold; color: #6c8cff; }
+        nav a { color: #b0c4de; text-decoration: none; margin-left: 30px; transition: color 0.3s; }
+        nav a:hover { color: #6c8cff; }
+        main { max-width: 800px; margin: 80px auto; padding: 0 20px; }
+        h1 { font-size: 42px; color: #ffffff; margin-bottom: 20px; border-left: 4px solid #6c8cff; padding-left: 15px; }
+        .subtitle { color: #8a9bb5; font-size: 18px; margin-bottom: 40px; }
+        .content-box { background-color: #141a29; border: 1px solid #1e2740; border-radius: 8px; padding: 30px; margin-bottom: 20px; }
+        h3 { color: #6c8cff; margin-bottom: 15px; }
+        p { color: #b0c4de; margin-bottom: 10px; }
+        .back-btn { display: inline-block; margin-top: 40px; color: #8a9bb5; text-decoration: none; transition: color 0.3s; }
+        .back-btn:hover { color: #6c8cff; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">NiCo 工作室</div>
+        <nav><a href="/">返回首页</a></nav>
+    </header>
+    <main>
+        <h1>nico2d / nico3d</h1>
+        <p class="subtitle">为智能硬件与裸机系统打造的进阶图形渲染引擎。</p>
+        <div class="content-box">
+            <h3>渲染引擎</h3>
+            <p>直接对接底层显存帧缓冲（FrameBuffer）。无论是绘制 2D 的用户界面，还是渲染 3D 的立体几何，都能做到极致的低延迟与高性能。</p>
+        </div>
+        <div class="content-box">
+            <h3>状态：内测中</h3>
+            <p>目前该图形库正在 NiCo 工作室内部进行 ESP32-S3 与 UEFI 裸机环境的双重压力测试，敬请期待后续开源版本。</p>
+        </div>
+        <a href="/" class="back-btn">← 返回上一页</a>
+    </main>
+</body>
+</html>
