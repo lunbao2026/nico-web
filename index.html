@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NiCo 工作室 - 极客造物</title>
+    <style>
+        /* 极客暗黑风 */
+        :root {
+            --bg: #0a0e17;
+            --text: #b0c4de;
+            --accent: #6c8cff;
+            --border: #1e2740;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: 'Courier New', Courier, monospace; /* 代码字体 */
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            overflow: hidden;
+        }
+
+        /* 纯 CSS 画一个极简的 Logo 占位 */
+        .logo-container {
+            font-size: 64px;
+            font-weight: bold;
+            color: var(--accent);
+            letter-spacing: 4px;
+            margin-bottom: 10px;
+            text-shadow: 0 0 20px rgba(108, 140, 255, 0.4);
+        }
+
+        .slogan {
+            font-size: 16px;
+            color: #5a6a7e;
+            margin-bottom: 50px;
+            letter-spacing: 2px;
+        }
+
+        /* 终端窗口样式 */
+        .terminal {
+            background: #1a1f2e;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            width: 80%;
+            max-width: 600px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .terminal-header {
+            background: #141a29;
+            padding: 10px 15px;
+            border-top-left-radius: 8px;
+            border-top-right-radius: 8px;
+            display: flex;
+            gap: 8px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .dot { width: 12px; height: 12px; border-radius: 50%; }
+        .red { background: #ff5f56; }
+        .yellow { background: #ffbd2e; }
+        .green { background: #27c93f; }
+
+        .terminal-body {
+            padding: 20px;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        .command { color: #27c93f; }
+        .output { color: var(--text); margin-bottom: 15px; }
+        .blink { animation: blink 1s step-end infinite; color: var(--accent); }
+        
+        @keyframes blink { 50% { opacity: 0; } }
+
+        /* 底部按钮 */
+        .links {
+            margin-top: 40px;
+            display: flex;
+            gap: 20px;
+        }
+
+        a {
+            color: var(--text);
+            text-decoration: none;
+            border: 1px solid var(--border);
+            padding: 10px 20px;
+            border-radius: 6px;
+            transition: all 0.3s;
+            font-family: sans-serif;
+            font-size: 14px;
+        }
+
+        a:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+            background: rgba(108, 140, 255, 0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Logo 和 Slogan -->
+    <div class="logo-container">NiCo</div>
+    <div class="slogan">用最便宜的硬件，造最硬核的系统</div>
+
+    <!-- 极客终端窗口 -->
+    <div class="terminal">
+        <div class="terminal-header">
+            <div class="dot red"></div>
+            <div class="dot yellow"></div>
+            <div class="dot green"></div>
+        </div>
+        <div class="terminal-body">
+            <div class="command">~ $ ./start_nico.sh</div>
+            <div class="output">
+                [OK] 底层架构 DS-OS 加载中...<br>
+                [OK] 图形库 nico2d / nico3d 已就绪<br>
+                [OK] 局域网通讯 NC Chat 已连接<br>
+                [OK] AI 引擎 (DeepSeek) 状态正常<br>
+                <br>
+                欢迎来到 NiCo 工作室。我们正在重新定义硬件与系统的边界。
+            </div>
+            <div><span class="command">~ $</span> <span class="blink">_</span></div>
+        </div>
+    </div>
+
+    <!-- 底部链接 -->
+    <div class="links">
+        <a href="https://github.com/lunbao2026" target="_blank">GitHub</a>
+        <a href="#">DWAT 文档</a>
+        <a href="#">联系合作</a>
+    </div>
+
+</body>
+</html>
